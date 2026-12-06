@@ -3,6 +3,8 @@
 One exact price in USD for the Binance BTC/USDT daily close at 00:00 UTC
 on 2026-12-07, plus one sentence of concrete reasoning. Deterministic:
 the same text, byte for byte, on every run. No network, no randomness.
+The line must be exactly one line: no internal newline, no trailing
+whitespace.
 
 The call, made 2026-12-06 ~13:50 UTC with Bitcoin at $45,791, up 9% on
 the day (24h range $42,076-$47,107): $46,800. The breakout above
